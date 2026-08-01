@@ -1,0 +1,12 @@
+# Ignore API keys and secrets
+.env
+
+# Ignore virtual environment
+.venv/
+env/
+venv/
+
+# Ignore Python cache & temporary files
+__pycache__/
+*.pyc
+.DS_Store
