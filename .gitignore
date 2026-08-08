@@ -10,6 +10,9 @@ __pycache__/
 # Environment variables
 .env
 
+# Local test file
+testmodel.py
+
 # VS Code settings
 .vscode/
 
